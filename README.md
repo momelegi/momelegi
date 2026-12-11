@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mohamed Kamal Ahmed 👋
 
-<!--
-**momelegi/momelegi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Data Analyst · 10 years of experience · Applying AI to data analysis**
 
-Here are some ideas to get you started:
+I turn messy data into clear decisions using **SQL, R, Power BI and Excel**, and I use **AI** to make analysis faster, more automated and more reliable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Portfolio: [momelegi.github.io](https://momelegi.github.io)
+💼 LinkedIn: [Mohamed Kamal Ahmed](https://www.linkedin.com/in/mohamed-kamal-97758524/)
+📫 Email: m.elmelegi@gmail.com
+
+## 🔭 Focus areas
+- Analysis and modeling in SQL and R
+- Power BI and Excel reporting that leaders can trust
+- AI-assisted analysis: query drafting, anomaly detection and automated reporting, always validated
+
+## 🛠️ Toolbox
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 📌 Projects
+Case studies are being added. See the [portfolio](https://momelegi.github.io) for details.
