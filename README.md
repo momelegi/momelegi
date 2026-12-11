@@ -5,7 +5,7 @@
 I turn messy data into clear decisions using **SQL, R, Power BI and Excel**, and I use **AI** to make analysis faster, more automated and more reliable.
 
 🌐 Portfolio: [momelegi.github.io](https://momelegi.github.io)
-💼 LinkedIn: [Mohamed Kamal Ahmed](https://www.linkedin.com/in/mohamed-kamal-97758524/)
+💼 LinkedIn: [Mohamed Kamal Ahmed](https://www.linkedin.com/in/mohamed-kamal-ahmed-97758524/)
 📫 Email: m.elmelegi@gmail.com
 
 ## 🔭 Focus areas
