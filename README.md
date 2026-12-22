@@ -2,7 +2,7 @@
 
 **Senior Data Analyst · 10 years of experience · Applying AI to data analysis**
 
-I turn messy data into clear decisions using **SQL, R, Power BI and Excel**, and I use **AI** to make analysis faster, more automated and more reliable.
+I turn messy data into clear decisions using **SQL, R, Power BI and Excel**, and I use **AI** partially to make analysis faster, more automated and more reliable.
 
 🌐 Portfolio: [momelegi.github.io](https://momelegi.github.io)
 💼 LinkedIn: [Mohamed Kamal Ahmed](https://www.linkedin.com/in/mohamed-kamal-ahmed-97758524/)
